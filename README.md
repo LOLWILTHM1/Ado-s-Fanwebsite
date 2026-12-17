@@ -19,10 +19,17 @@ Features
 
 Technologies Used
 1.Laravel 11
+
 2.PHP
+
 3.JavaScript
+
 4.HTML5
+
 5.CSS3
+
 6.Supabase
+
 7.PostgreSQL Database
+
 8.Supabase Storage
