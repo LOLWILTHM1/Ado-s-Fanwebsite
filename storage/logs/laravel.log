@@ -1,0 +1,8 @@
+[2026-12-16 14:42:58] local.ERROR: Namespace declaration statement has to be the very first statement or after any declare call in the script {"userId":1,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Namespace declaration statement has to be the very first statement or after any declare call in the script at C:/Users/Wilson/OneDrive/Website/Ado's Website/ado-web/app/Services/SupabaseService.php:4)
+[stacktrace]
+#0 {main}
+"} 
+[2026-12-16 14:43:19] local.ERROR: Namespace declaration statement has to be the very first statement or after any declare call in the script {"userId":1,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Namespace declaration statement has to be the very first statement or after any declare call in the script at C:/Users/Wilson/OneDrive/Website/Ado's Website/ado-web/app/Services/SupabaseService.php:4)
+[stacktrace]
+#0 {main}
+"} 
