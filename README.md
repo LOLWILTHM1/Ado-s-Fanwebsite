@@ -4,11 +4,17 @@ A fan-made website dedicated to Ado, featuring her discography, music player, ar
 Features
 
 1.Discography – Browse Ado's albums and songs.
+
 2.Music Player – Select, play, pause, and navigate between tracks.
+
 3.Album Covers – Display album artwork using Supabase Storage.
+
 4.Artwork Gallery – Explore Ado-related artwork.
+
 5.User Authentication – Register, log in, and manage your account.
+
 6.Profile Avatar – Customize your profile avatar.
+
 7.Responsive Interface – Designed to provide an enjoyable browsing experience.
 
 Technologies Used
