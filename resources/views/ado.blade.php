@@ -15,7 +15,7 @@
         rel="stylesheet">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="{{ asset('css/ado.css') }}">
+    <link rel="stylesheet" href="{{ secure_asset('css/ado.css') }}">
 </head>
 
 <body>
